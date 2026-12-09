@@ -39714,6 +39714,22 @@ function Sponsors() {
 			className: "sponsors",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+					href: "https://www.joylovedolls.com/",
+					target: "_blank",
+					rel: "noopener",
+					"aria-label": "Joy Love Dolls",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+							src: "/images/sponsors/joylovedolls.png",
+							alt: "Joy Love Dolls",
+							loading: "lazy",
+							decoding: "async"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
+						"Joy Love Dolls"
+					]
+				}) }),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
 					href: "https://www.xndoll.com",
 					target: "_blank",
 					rel: "noopener",
