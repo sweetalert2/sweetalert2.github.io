@@ -135,6 +135,13 @@ export function Sponsors() {
 
       <div className="sponsors">
         <div>
+          <a href="https://www.joylovedolls.com/" target="_blank" rel="noopener" aria-label="Joy Love Dolls">
+            <img src="/images/sponsors/joylovedolls.png" alt="Joy Love Dolls" loading="lazy" decoding="async" />
+            <br />
+            Joy Love Dolls
+          </a>
+        </div>
+        <div>
           <a href="https://www.xndoll.com" target="_blank" rel="noopener" aria-label="XNDOLL">
             <img src="/images/sponsors/xndoll.png" alt="XNDOLL" loading="lazy" decoding="async" />
             <br />
