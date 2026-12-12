@@ -13,13 +13,12 @@
   <!--
     Resource hints. Nothing here is on the critical path any more now that no
     stylesheet is loaded from a third party, so there is no preconnect: these
-    origins are all either deferred (analytics), fetched after mount (the
-    GitHub/npm stats in Header.tsx, the stars iframe), or may never be used at
-    all (Algolia, which requests only once someone types in the search box).
-    dns-prefetch covers the DNS lookup without spending a connection up front.
+    origins are all either fetched after mount (the GitHub/npm stats in
+    Header.tsx, the stars iframe) or may never be used at all (Algolia, which
+    requests only once someone types in the search box). dns-prefetch covers
+    the DNS lookup without spending a connection up front.
   -->
   <link rel="dns-prefetch" href="https://38BPOKYOZ2-dsn.algolia.net" />
-  <link rel="dns-prefetch" href="https://analytics.limonte.dev" />
   <link rel="dns-prefetch" href="https://api.github.com" />
   <link rel="dns-prefetch" href="https://api.npmjs.org" />
   <link rel="dns-prefetch" href="https://ghbtns.com" />
@@ -46,12 +45,6 @@
   <!-- https://goo.gl/qRE0vM -->
   <meta name="theme-color" content="#f2f4f6" />
 
-
-  <script
-    defer
-    src="https://analytics.limonte.dev/script.js"
-    data-website-id="81d20216-968e-4799-b130-9e9ca2f8bd66"
-  ></script>
   <script type="module" crossorigin src="/assets/recipe-gallery-D99TqvMV.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DQp2zzRu.js">
   <link rel="modulepreload" crossorigin href="/assets/components-D7l0Vpch.js">
