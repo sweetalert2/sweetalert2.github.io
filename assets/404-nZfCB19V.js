@@ -1,4 +1,4 @@
-import { _ as require_jsx_runtime, g as renderRecipe, h as Nav } from "./components-D7l0Vpch.js";
+import { _ as require_jsx_runtime, g as renderRecipe, h as Nav } from "./components-DzAirWh5.js";
 // src/404.tsx
 var import_jsx_runtime = require_jsx_runtime();
 function NotFound() {

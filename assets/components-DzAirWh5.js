@@ -39544,6 +39544,22 @@ function Sponsors() {
 			className: "sponsors",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+					href: "https://swissclone.com/",
+					target: "_blank",
+					rel: "noopener",
+					"aria-label": "Swiss Clone Watches",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+							src: "/images/sponsors/swissclone.png",
+							alt: "Swiss Clone Watches",
+							loading: "lazy",
+							decoding: "async"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
+						"Swiss Clone Watches"
+					]
+				}) }),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
 					href: "https://freispace.com/",
 					target: "_blank",
 					rel: "noopener",
