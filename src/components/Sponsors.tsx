@@ -27,6 +27,13 @@ export function Sponsors() {
 
       <div className="sponsors">
         <div>
+          <a href="https://swissclone.com/" target="_blank" rel="noopener" aria-label="Swiss Clone Watches">
+            <img src="/images/sponsors/swissclone.png" alt="Swiss Clone Watches" loading="lazy" decoding="async" />
+            <br />
+            Swiss Clone Watches
+          </a>
+        </div>
+        <div>
           <a
             href="https://freispace.com/"
             target="_blank"
