@@ -325,7 +325,7 @@ export default {
     })
 
     if (ipAddress) {
-      window.Swal.fire(`Your IP address is ${ipAddress}`)
+      window.Swal.fire({ text: `Your IP address is ${ipAddress}` })
     }
   },
   async emailInput() {
@@ -380,7 +380,7 @@ export default {
     })
 
     if (text) {
-      window.Swal.fire(text)
+      window.Swal.fire({ text })
     }
   },
   async selectInput() {
@@ -532,7 +532,7 @@ export default {
     })
 
     if (formValues) {
-      window.Swal.fire(JSON.stringify(formValues))
+      window.Swal.fire({ text: JSON.stringify(formValues) })
     }
   },
 }

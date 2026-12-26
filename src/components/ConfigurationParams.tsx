@@ -9,6 +9,11 @@ export function ConfigurationParams() {
 
         <p className="center">Here are the keys that you can use if you pass an object into sweetAlert2:</p>
 
+        <p className="center">
+          [Security] Titles, footers, button texts, validation messages and some other parameters are rendered as HTML
+          and are NOT sanitized. To show user input, use <strong>titleText</strong> and <strong>text</strong>.
+        </p>
+
         <table id="api">
           <thead>
             <tr className="titles">
