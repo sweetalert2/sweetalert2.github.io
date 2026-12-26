@@ -1,6 +1,14 @@
 import { examples } from '../examples'
 import { CodeExample } from './CodeExample'
 
+const securityNote = (
+  <>
+    <br />
+    [Security] SweetAlert2 does NOT sanitize this parameter. It is the developer's responsibility to escape any user
+    input, so XSS attacks would be prevented.
+  </>
+)
+
 export function ConfigurationParams() {
   return (
     <>
@@ -27,7 +35,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>''</i>
               </td>
-              <td>The title of the popup, as HTML.</td>
+              <td>
+                The title of the popup, as HTML.
+                {securityNote}
+              </td>
             </tr>
             <tr id="titleText">
               <td>
@@ -99,7 +110,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>undefined</i>
               </td>
-              <td>The custom HTML content for an icon.</td>
+              <td>
+                The custom HTML content for an icon.
+                {securityNote}
+              </td>
             </tr>
             <tr id="animation">
               <td>
@@ -168,7 +182,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>''</i>
               </td>
-              <td>The footer of the popup. Can be either plain text or HTML.</td>
+              <td>
+                The footer of the popup. Can be either plain text or HTML.
+                {securityNote}
+              </td>
             </tr>
             <tr id="backdrop">
               <td>
@@ -472,7 +489,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>'OK'</i>
               </td>
-              <td>Use this to change the text on the "Confirm"-button.</td>
+              <td>
+                Use this to change the text on the "Confirm"-button.
+                {securityNote}
+              </td>
             </tr>
             <tr id="denyButtonText">
               <td>
@@ -481,7 +501,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>'No'</i>
               </td>
-              <td>Use this to change the text on the "Deny"-button.</td>
+              <td>
+                Use this to change the text on the "Deny"-button.
+                {securityNote}
+              </td>
             </tr>
             <tr id="cancelButtonText">
               <td>
@@ -490,7 +513,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>'Cancel'</i>
               </td>
-              <td>Use this to change the text on the "Cancel"-button.</td>
+              <td>
+                Use this to change the text on the "Cancel"-button.
+                {securityNote}
+              </td>
             </tr>
             <tr id="confirmButtonColor">
               <td>
@@ -649,7 +675,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>'&amp;times;'</i>
               </td>
-              <td>Use this to change the content of the close button.</td>
+              <td>
+                Use this to change the content of the close button.
+                {securityNote}
+              </td>
             </tr>
             <tr id="closeButtonAriaLabel">
               <td>
@@ -669,7 +698,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>''</i>
               </td>
-              <td>Use this to change the HTML content of the loader.</td>
+              <td>
+                Use this to change the HTML content of the loader.
+                {securityNote}
+              </td>
             </tr>
             <tr id="showLoaderOnConfirm">
               <td>
@@ -826,7 +858,12 @@ export function ConfigurationParams() {
                 <br />
                 <i>''</i>
               </td>
-              <td>Input field label.</td>
+              <td>
+                Input field label.
+                <br />
+                [Security] When <strong>input</strong> is <strong>'checkbox'</strong> and{' '}
+                <strong>inputPlaceholder</strong> is not set, this parameter is rendered as HTML and is NOT sanitized.
+              </td>
             </tr>
             <tr id="inputPlaceholder">
               <td>
@@ -835,7 +872,12 @@ export function ConfigurationParams() {
                 <br />
                 <i>''</i>
               </td>
-              <td>Input field placeholder.</td>
+              <td>
+                Input field placeholder.
+                <br />
+                [Security] When <strong>input</strong> is <strong>'checkbox'</strong>, this parameter is rendered as
+                HTML and is NOT sanitized.
+              </td>
             </tr>
             <tr id="inputValue">
               <td>
@@ -871,6 +913,9 @@ export function ConfigurationParams() {
                 that represent option text. You can also provide plain object or Map as values that will represented a
                 group of options, being the label of this <strong>&lt;optgroup&gt;</strong> the key. Finally, you can
                 also provide a Promise that resolves with one of those types.
+                <br />
+                [Security] When <strong>input</strong> is <strong>'radio'</strong>, option labels are rendered as HTML
+                and are NOT sanitized.
               </td>
             </tr>
             <tr id="inputAutoFocus">
@@ -930,6 +975,8 @@ export function ConfigurationParams() {
                   </li>
                 </ul>
                 See <a href="#input-select">usage example</a>.
+                <br />
+                [Security] The returned message is rendered as HTML and is NOT sanitized.
               </td>
             </tr>
             <tr id="validationMessage">
@@ -939,7 +986,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>undefined</i>
               </td>
-              <td>A custom validation message for default validators (email, url).</td>
+              <td>
+                A custom validation message for default validators (email, url).
+                {securityNote}
+              </td>
             </tr>
             <tr id="progressSteps">
               <td>
@@ -948,7 +998,10 @@ export function ConfigurationParams() {
                 <br />
                 <i>[]</i>
               </td>
-              <td>Progress steps, useful for queues.</td>
+              <td>
+                Progress steps, useful for queues.
+                {securityNote}
+              </td>
             </tr>
             <tr id="currentProgressStep">
               <td>

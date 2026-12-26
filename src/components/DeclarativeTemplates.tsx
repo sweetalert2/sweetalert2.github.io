@@ -114,7 +114,8 @@ export function DeclarativeTemplates() {
           withoutCodepen
         />
         <p className="center">
-          [Security] The <strong>value</strong> attribute of <strong>swal-function-param</strong> is evaluated using{' '}
+          [Security] SweetAlert2 does NOT sanitize the template, its content is rendered as HTML. The{' '}
+          <strong>value</strong> attribute of <strong>swal-function-param</strong> is evaluated using{' '}
           <code>new Function()</code>, which behaves like <code>eval()</code>. Only use{' '}
           <strong>swal-function-param</strong> with trusted template content.
         </p>
