@@ -996,13 +996,11 @@ $bouncing-logo-min-height: 35%;
   }
 }
 
-// stylelint-disable-next-line
 .DocSearch-Button {
   margin: 0;
 }
 
 @media all and (width <= 750px) {
-  // stylelint-disable-next-line
   .DocSearch-Container {
     position: fixed !important;
   }
