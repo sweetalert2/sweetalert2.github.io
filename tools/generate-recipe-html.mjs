@@ -120,7 +120,7 @@ const recipes = [
     name: 'sidebars-drawers',
     title: 'Sidebars and Drawers',
     description:
-      'Turn SweetAlert2 popups into left, right, top and bottom drawers using position and animate.css show and hide classes.',
+      'Turn SweetAlert2 popups into left, right, top and bottom drawers, with swipe to close for the bottom one.',
   },
   {
     name: 'pdf-viewer',

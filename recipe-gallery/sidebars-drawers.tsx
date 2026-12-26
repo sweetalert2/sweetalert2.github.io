@@ -3,6 +3,7 @@ import { renderRecipe } from '../src/utils'
 import { Sandpack } from './components/Sandpack'
 
 const html = (await import(`./sidebars-drawers-html.html?raw`)).default
+const styles = (await import(`./sidebars-drawers-styles.css?raw`)).default
 const src = (await import(`./sidebars-drawers-src?raw`)).default
 
 function Recipe() {
@@ -12,17 +13,14 @@ function Recipe() {
       <h1>Sidebars and Drawers (Left, Right, Top, Bottom)</h1>
 
       <p>
-        In this example custom animations are powered by{' '}
-        <a href="https://animate.style/" target="_blank" rel="noreferrer noopener" className="nowrap">
-          Animate.css
-        </a>
-        , but it's possible to use any custom animations.
+        Drawers are popups with <strong>position</strong>, <strong>grow</strong> and some CSS. The bottom drawer can be
+        closed by swiping its handle down.
       </p>
 
       <Sandpack
-        entry="/App.tsx"
         files={{
-          '/App.tsx': src,
+          '/App.ts': src,
+          '/styles.css': styles,
           '/index.html': { code: html, hidden: true },
         }}
         editorHeight={650}
