@@ -1,0 +1,108 @@
+.drawer-container {
+  padding: 0;
+}
+
+.drawer {
+  display: flex !important;
+  flex-direction: column;
+  max-width: 85vw;
+  border-radius: 0;
+}
+
+.drawer-left,
+.drawer-right {
+  height: 100dvh;
+}
+
+.drawer-top,
+.drawer-bottom {
+  max-width: none;
+  max-height: 80dvh;
+}
+
+.drawer-top {
+  border-radius: 0 0 16px 16px;
+}
+
+.drawer-bottom {
+  padding-bottom: max(1.25em, env(safe-area-inset-bottom));
+  border-radius: 16px 16px 0 0;
+}
+
+.drawer-content {
+  flex: 1;
+  overscroll-behavior: contain;
+}
+
+/* the close button is positioned by grid in regular popups */
+.drawer .swal2-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* keep long titles clear of the close button */
+.drawer .swal2-title {
+  padding-inline: 1.5em;
+}
+
+.drawer-handle {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  height: 32px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.drawer-handle::after {
+  width: 40px;
+  height: 5px;
+  border-radius: 5px;
+  background: #bbb;
+  content: '';
+}
+
+/* ANIMATIONS */
+.drawer-left {
+  --drawer-closed: translateX(-100%);
+}
+
+.drawer-right {
+  --drawer-closed: translateX(100%);
+}
+
+.drawer-top {
+  --drawer-closed: translateY(-100%);
+}
+
+.drawer-bottom {
+  --drawer-closed: translateY(100%);
+}
+
+.drawer-show {
+  animation: drawer-show 0.3s ease-out;
+}
+
+.drawer-hide {
+  animation: drawer-hide 0.2s ease-in forwards;
+}
+
+@keyframes drawer-show {
+  from {
+    transform: var(--drawer-closed);
+  }
+}
+
+@keyframes drawer-hide {
+  to {
+    transform: var(--drawer-closed);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-show,
+  .drawer-hide {
+    animation-duration: 1ms;
+  }
+}
