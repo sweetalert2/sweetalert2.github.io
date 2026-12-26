@@ -1,5 +1,5 @@
-import { _ as require_jsx_runtime, g as renderRecipe, h as Nav } from "./components-DzAirWh5.js";
-import { n as __vitePreload, t as Sandpack } from "./Sandpack-DrU94_D2.js";
+import { _ as require_jsx_runtime, g as renderRecipe, h as Nav } from "./components-lmyJMmF1.js";
+import { n as __vitePreload, t as Sandpack } from "./Sandpack-DFDt1BRz.js";
 // recipe-gallery/validation-message-custom-icon.tsx
 var import_jsx_runtime = require_jsx_runtime();
 var html = (await __vitePreload(async () => {

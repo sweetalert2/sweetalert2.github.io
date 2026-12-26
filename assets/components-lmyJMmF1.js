@@ -33024,7 +33024,7 @@ var functions_default = {
 				if (!value) return "You need to write something!";
 			}
 		});
-		if (ipAddress) window.Swal.fire(`Your IP address is ${ipAddress}`);
+		if (ipAddress) window.Swal.fire({ text: `Your IP address is ${ipAddress}` });
 	},
 	async emailInput() {
 		const { value: email } = await window.Swal.fire({
@@ -33065,7 +33065,7 @@ var functions_default = {
 			inputAttributes: { "aria-label": "Type your message here" },
 			showCancelButton: true
 		});
-		if (text) window.Swal.fire(text);
+		if (text) window.Swal.fire({ text });
 	},
 	async selectInput() {
 		const { value: fruit } = await window.Swal.fire({
@@ -33192,7 +33192,7 @@ var functions_default = {
 				return [document.getElementById("swal-input1").value, document.getElementById("swal-input2").value];
 			}
 		});
-		if (formValues) window.Swal.fire(JSON.stringify(formValues));
+		if (formValues) window.Swal.fire({ text: JSON.stringify(formValues) });
 	}
 };
 // src/examples/functionStrings.ts
@@ -36842,6 +36842,16 @@ function ConfigurationParams() {
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "center",
 					children: "Here are the keys that you can use if you pass an object into sweetAlert2:"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "center",
+					children: [
+						"[Security] Titles, footers, button texts, validation messages and some other parameters are rendered as HTML and are NOT sanitized. To show user input, use ",
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "titleText" }),
+						" and ",
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "text" }),
+						"."
+					]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("table", {
 					id: "api",
