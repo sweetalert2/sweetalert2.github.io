@@ -8,27 +8,58 @@ on:
   schedule:
     - cron: '0 3 * * *'
 
+permissions:
+  contents: read
+
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v5
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
 
       - run: bun install
       - run: bun run lint
       - run: bun run build
 
-      - name: Deploy 🚀
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: github.event_name == 'push'
-        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          name: dist
+          path: dist
+          if-no-files-found: error
+          retention-days: 1
+
+  # the only job that can write, it doesn't run any code from npm packages
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # to be able to push to the gh-pages branch
+
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: dist
+          path: dist
+
+      - name: Deploy 🚀
+        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           branch: gh-pages
           folder: dist
 
+  links:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
       - name: Check for broken links
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: src/**/*.tsx --exclude https://api.github.com --exclude https://codepen.io/pen/define --exclude https://www.minisexdoll.com/anime-sexdoll/ --exclude https://www.mymasturbators.com/ --exclude https://github.com/sweetalert2/sweetalert2/commits/main --exclude https://sextoycollective.com/ --exclude https://www.pidoll.com/ --exclude https://www.uusexdoll.com/ --exclude https://www.nakedoll.com/ --exclude https://doctorclimax.com/ --exclude https://www.cloudways.com/ --exclude https://cutesexdoll.com/ --exclude https://www.buypenispump.com/ --exclude https://www.myminisexdoll.com/ --exclude https://www.uusextoy.com/ --exclude https://www.bestrealdoll.com/ --exclude https://www.sexdollpartner.com/ --exclude https://www.xndoll.com/ --exclude https://anniesdollhouse.com/ --exclude https://www.sexdolltech.com/ --exclude https://www.xspacecup.com/ --exclude https://www.blueplenum.com/ --exclude https://www.inksonic.com/ --exclude https://www.sextorso.com/ --exclude https://www.sexdollsoff.com/ --exclude https://www.gutdolls.com/ --exclude https://www.karenlovely.jp/ --exclude https://www.uloversdoll.com/ --exclude https://www.npmjs.com/ --exclude https://www.lovedolltorso.com/ --exclude https://www.yeloly.com/ --exclude https://www.yeloly.de/ --exclude https://www.uloversdoll.de/ --exclude https://www.hugedildo.com/ --exclude https://www.sosexdoll.com/ --exclude https://realsexdoll.com/ --exclude https://pleasuremenow.com/ --exclude https://www.joylovedolls.com/
           fail: true
