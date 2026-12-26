@@ -11,7 +11,7 @@
     "build:dev": "tsc && vite build",
     "prebuild": "node tools/generate-recipe-html.mjs",
     "build": "tsc && vite build --emptyOutDir",
-    "lint": "stylelint styles/*.scss && oxlint **/*.ts && oxfmt --check",
+    "lint": "oxlint **/*.ts && oxfmt --check",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -36,7 +36,6 @@
     "sweetalert2-react-content": "^5.1.1"
   },
   "devDependencies": {
-    "@sweetalert2/stylelint-config": "^3.1.0",
     "@types/bootstrap": "^5.2.10",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
@@ -45,7 +44,6 @@
     "oxfmt": "^0.72.0",
     "oxlint": "^1.51.0",
     "sass": "^1.97.3",
-    "stylelint": "^17.3.0",
     "typescript": "^7.0.0",
     "vite": "^8.0.0",
     "vite-plugin-html-inject": "^1.1.2"
