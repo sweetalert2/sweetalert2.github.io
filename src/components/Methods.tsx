@@ -281,11 +281,7 @@ export function Methods() {
               <td>
                 <h4>Swal.showValidationMessage(message)</h4>
               </td>
-              <td>
-                Show the validation message DOM node.
-                <br />
-                [Security] The message is rendered as HTML and is NOT sanitized.
-              </td>
+              <td>Show the validation message DOM node.</td>
             </tr>
             <tr>
               <td>

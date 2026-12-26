@@ -325,7 +325,7 @@ export default {
     })
 
     if (ipAddress) {
-      window.Swal.fire({ titleText: `Your IP address is ${ipAddress}` })
+      window.Swal.fire({ text: `Your IP address is ${ipAddress}` })
     }
   },
   async emailInput() {
@@ -337,7 +337,7 @@ export default {
     })
 
     if (email) {
-      window.Swal.fire({ titleText: `Entered email: ${email}` })
+      window.Swal.fire(`Entered email: ${email}`)
     }
   },
   async urlInput() {
@@ -348,7 +348,7 @@ export default {
     })
 
     if (url) {
-      window.Swal.fire({ titleText: `Entered URL: ${url}` })
+      window.Swal.fire(`Entered URL: ${url}`)
     }
   },
   async passwordInput() {
@@ -365,7 +365,7 @@ export default {
     })
 
     if (password) {
-      window.Swal.fire({ titleText: `Entered password: ${password}` })
+      window.Swal.fire(`Entered password: ${password}`)
     }
   },
   async textareaInput() {
@@ -415,7 +415,7 @@ export default {
     })
 
     if (fruit) {
-      window.Swal.fire({ titleText: `You selected: ${fruit}` })
+      window.Swal.fire(`You selected: ${fruit}`)
     }
   },
   async radioInput() {
@@ -442,7 +442,7 @@ export default {
     })
 
     if (color) {
-      window.Swal.fire({ text: `You selected: ${color}` })
+      window.Swal.fire({ html: `You selected: ${color}` })
     }
   },
   async checkboxInput() {
@@ -532,7 +532,7 @@ export default {
     })
 
     if (formValues) {
-      window.Swal.fire({ titleText: JSON.stringify(formValues) })
+      window.Swal.fire({ text: JSON.stringify(formValues) })
     }
   },
 }
