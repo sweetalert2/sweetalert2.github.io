@@ -39,10 +39,13 @@ const Swal = require('sweetalert2')`}
             withoutCodepen
           />
           <div className="mobile-hidden">
-            <p>It's also possible to import JS and CSS separately, e.g. if you need to customize styles:</p>
+            <p>
+              It's also possible to import JS and CSS separately. To customize styles, use{' '}
+              <a href="#css-variables">CSS variables</a>.
+            </p>
             <CodeExample
               code={`import Swal from 'sweetalert2/dist/sweetalert2.js'
-import 'sweetalert2/src/sweetalert2.scss'`}
+import 'sweetalert2/dist/sweetalert2.css'`}
               withoutCodepen
             />
             <p>2. Call the sweetAlert2-function after the page has loaded</p>

@@ -64,6 +64,9 @@ export function Sidebar() {
       <a href="/#themes" className="mobile-hidden" onClick={() => Swal.close()}>
         <span>Themes</span>
       </a>
+      <a href="/#css-variables" className="mobile-hidden" onClick={() => Swal.close()}>
+        <span>CSS Variables</span>
+      </a>
       <a href="/#configuration" className="mobile-hidden" onClick={() => Swal.close()}>
         <span>Configuration Params</span>
       </a>
