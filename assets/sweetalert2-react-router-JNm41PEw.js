@@ -1,6 +1,6 @@
-import { _ as require_jsx_runtime, g as renderRecipe, h as Nav } from "./components-C0kHJ7l1.js";
-import { n as __vitePreload, t as Sandpack } from "./Sandpack-CuJxwGhF.js";
-import { t as CreatePortalDocs } from "./CreatePortalDocs-tLYwpesK.js";
+import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-DNtOVHeA.js";
+import { n as __vitePreload, t as Sandpack } from "./Sandpack-CC4SXOYB.js";
+import { t as CreatePortalDocs } from "./CreatePortalDocs-BybtPC8u.js";
 // recipe-gallery/sweetalert2-react-router.tsx
 var import_jsx_runtime = require_jsx_runtime();
 var src = (await __vitePreload(async () => {

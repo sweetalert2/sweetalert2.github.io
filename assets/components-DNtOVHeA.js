@@ -32508,6 +32508,12 @@ function Sidebar() {
 				children: /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Themes" })
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsx("a", {
+				href: "/#css-variables",
+				className: "mobile-hidden",
+				onClick: () => import_sweetalert2_all.default.close(),
+				children: /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "CSS Variables" })
+			}),
+			/* @__PURE__ */ import_jsx_runtime.jsx("a", {
 				href: "/#configuration",
 				className: "mobile-hidden",
 				onClick: () => import_sweetalert2_all.default.close(),
@@ -36832,10 +36838,18 @@ const Swal = require('sweetalert2')`,
 				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "mobile-hidden",
 					children: [
-						/* @__PURE__ */ import_jsx_runtime.jsx("p", { children: "It's also possible to import JS and CSS separately, e.g. if you need to customize styles:" }),
+						/* @__PURE__ */ import_jsx_runtime.jsxs("p", { children: [
+							"It's also possible to import JS and CSS separately. To customize styles, use",
+							" ",
+							/* @__PURE__ */ import_jsx_runtime.jsx("a", {
+								href: "#css-variables",
+								children: "CSS variables"
+							}),
+							"."
+						] }),
 						/* @__PURE__ */ import_jsx_runtime.jsx(CodeExample, {
 							code: `import Swal from 'sweetalert2/dist/sweetalert2.js'
-import 'sweetalert2/src/sweetalert2.scss'`,
+import 'sweetalert2/dist/sweetalert2.css'`,
 							withoutCodepen: true
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsx("p", { children: "2. Call the sweetAlert2-function after the page has loaded" })
@@ -38747,6 +38761,202 @@ console.log(swalInstance.params.title) // Hello World!
 console.log(swalInstance.params.icon)  // info` })]
 		})
 	] });
+}
+// src/components/CssVariables.tsx
+var cssVariables = [
+	[
+		"width",
+		"32em",
+		"Width of the popup."
+	],
+	[
+		"padding",
+		"0 0 1.25em",
+		"Padding of the popup."
+	],
+	[
+		"background",
+		"white",
+		"Background of the popup."
+	],
+	[
+		"color",
+		"#545454",
+		"Text color of the popup."
+	],
+	[
+		"border",
+		"none",
+		"Border of the popup."
+	],
+	[
+		"border-radius",
+		"0.3125rem",
+		"Rounded corners of the popup."
+	],
+	[
+		"backdrop",
+		"rgba(0, 0, 0, 0.4)",
+		"Background of the page behind the popup."
+	],
+	[
+		"outline",
+		"0 0 0 3px rgba(100, 150, 200, 0.5)",
+		"Focus outline of the buttons, as a box-shadow. An rgba() color is replaced with the color of the button."
+	],
+	[
+		"confirm-button-background-color",
+		"#7066e0",
+		"Background color of the \"Confirm\" button."
+	],
+	[
+		"confirm-button-color",
+		"#fff",
+		"Text color of the \"Confirm\" button."
+	],
+	[
+		"confirm-button-border-radius",
+		"0.25em",
+		"Rounded corners of the \"Confirm\" button."
+	],
+	[
+		"deny-button-background-color",
+		"#dc3741",
+		"Background color of the \"Deny\" button."
+	],
+	[
+		"deny-button-color",
+		"#fff",
+		"Text color of the \"Deny\" button."
+	],
+	[
+		"deny-button-border-radius",
+		"0.25em",
+		"Rounded corners of the \"Deny\" button."
+	],
+	[
+		"cancel-button-background-color",
+		"#6e7881",
+		"Background color of the \"Cancel\" button."
+	],
+	[
+		"cancel-button-color",
+		"#fff",
+		"Text color of the \"Cancel\" button."
+	],
+	[
+		"cancel-button-border-radius",
+		"0.25em",
+		"Rounded corners of the \"Cancel\" button."
+	],
+	[
+		"input-border",
+		"1px solid #d9d9d9",
+		"Border of the input when it is not focused."
+	],
+	[
+		"input-border-radius",
+		"0.1875em",
+		"Rounded corners of the input."
+	],
+	[
+		"input-background",
+		"transparent",
+		"Background of the input."
+	],
+	[
+		"toast-border",
+		"none",
+		"Border of toasts."
+	],
+	[
+		"toast-box-shadow",
+		"a soft shadow",
+		"Shadow of toasts."
+	],
+	[
+		"show-animation",
+		"swal2-show 0.3s",
+		"Animation when the popup opens."
+	],
+	[
+		"hide-animation",
+		"swal2-hide 0.15s forwards",
+		"Animation when the popup closes."
+	],
+	[
+		"timer-progress-bar-background",
+		"rgba(0, 0, 0, 0.3)",
+		"Background of the timer progress bar."
+	]
+];
+function CssVariables() {
+	return /* @__PURE__ */ import_jsx_runtime.jsx(import_jsx_runtime.Fragment, { children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+		className: "mobile-hidden",
+		children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+			className: "center-container",
+			children: [
+				/* @__PURE__ */ import_jsx_runtime.jsx("h3", {
+					id: "css-variables",
+					children: "CSS Variables"
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("p", { children: [
+					"Use CSS variables to change the look of all popups. Set them on ",
+					/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "div.swal2-container" }),
+					", setting them on ",
+					/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: ":root" }),
+					" doesn't work reliably:"
+				] }),
+				/* @__PURE__ */ import_jsx_runtime.jsx(CodeExample, {
+					code: `<style>
+  div.swal2-container {
+    --swal2-border-radius: 1rem;
+    --swal2-confirm-button-background-color: seagreen;
+  }
+</style>`,
+					language: "xml",
+					withoutCodepen: true
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("p", { children: [
+					"To style only some popups, add your own class with ",
+					/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "customClass" }),
+					" and use it instead of",
+					" ",
+					/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "swal2-container" }),
+					":"
+				] }),
+				/* @__PURE__ */ import_jsx_runtime.jsx(CodeExample, {
+					code: `// CSS: div.my-popup { --swal2-width: 20em; }
+Swal.fire({
+  title: 'Saved!',
+  customClass: { container: 'my-popup' }
+})`,
+					withoutCodepen: true
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("p", { children: [
+					"The defaults below are for the light theme. Other ",
+					/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "--swal2-*" }),
+					" variables are internal and can change in any release."
+				] })
+			]
+		}), /* @__PURE__ */ import_jsx_runtime.jsxs("table", {
+			id: "css-variables-table",
+			children: [/* @__PURE__ */ import_jsx_runtime.jsx("thead", { children: /* @__PURE__ */ import_jsx_runtime.jsxs("tr", {
+				className: "titles",
+				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("th", { children: [
+					"Variable",
+					/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
+					"(",
+					/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "Default value" }),
+					")"
+				] }), /* @__PURE__ */ import_jsx_runtime.jsx("th", { children: "Description" })]
+			}) }), /* @__PURE__ */ import_jsx_runtime.jsx("tbody", { children: cssVariables.map(([name, defaultValue, description]) => /* @__PURE__ */ import_jsx_runtime.jsxs("tr", { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
+				/* @__PURE__ */ import_jsx_runtime.jsxs("h4", { children: ["--swal2-", name] }),
+				/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
+				/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: defaultValue })
+			] }), /* @__PURE__ */ import_jsx_runtime.jsx("td", { children: description })] }, name)) })]
+		})]
+	}) });
 }
 // src/components/DeclarativeTemplates.tsx
 function DeclarativeTemplates() {
@@ -40728,4 +40938,4 @@ Swal.fire({
 		})]
 	}) });
 }
-export { require_jsx_runtime as _, Icons as a, DeclarativeTemplates as c, Examples as d, Showcase as f, renderRecipe as g, Nav as h, InputTypes as i, ConfigurationParams as l, Header as m, Sponsors as n, HandlingDismissals as o, CodeExample as p, Methods as r, HandlingButtons as s, Themes as t, Installation as u, require_react as v };
+export { renderRecipe as _, Icons as a, DeclarativeTemplates as c, Installation as d, Examples as f, Nav as g, Header as h, InputTypes as i, CssVariables as l, CodeExample as m, Sponsors as n, HandlingDismissals as o, Showcase as p, Methods as r, HandlingButtons as s, Themes as t, ConfigurationParams as u, require_jsx_runtime as v, require_react as y };

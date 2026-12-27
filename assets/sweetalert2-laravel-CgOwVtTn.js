@@ -1,4 +1,4 @@
-import { _ as require_jsx_runtime, g as renderRecipe, h as Nav, p as CodeExample } from "./components-C0kHJ7l1.js";
+import { _ as renderRecipe, g as Nav, m as CodeExample, v as require_jsx_runtime } from "./components-DNtOVHeA.js";
 // recipe-gallery/sweetalert2-laravel.tsx
 var import_jsx_runtime = require_jsx_runtime();
 function Recipe() {
