@@ -1,6 +1,7 @@
 import { renderRecipe } from './utils'
 import {
   ConfigurationParams,
+  CssVariables,
   DeclarativeTemplates,
   Examples,
   HandlingButtons,
@@ -24,6 +25,7 @@ renderRecipe(
     <Examples />
     <Installation />
     <Themes />
+    <CssVariables />
     <ConfigurationParams />
     <DeclarativeTemplates />
     <HandlingButtons />
