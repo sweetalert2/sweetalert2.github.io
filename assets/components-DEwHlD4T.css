@@ -7905,6 +7905,10 @@ tr:hover .hover-anchor {
   --swal2-close-button-inset: 0;
   --swal2-close-button-font-size: 3em;
   --swal2-close-button-color: white;
+
+  /* TOASTS */
+  --swal2-toast-tint: 0%;
+  --swal2-toast-border: none;
 }
 
 /* Appearance animation */
@@ -7958,6 +7962,7 @@ tr:hover .hover-anchor {
   /* TOASTS */
   --swal2-toast-show-animation: none;
   --swal2-toast-hide-animation: none;
+  --swal2-toast-tint: 0%;
   --swal2-toast-border: 1px solid rgba(0, 0, 0, 0.3);
   --swal2-toast-box-shadow: none;
 }
@@ -8024,6 +8029,10 @@ tr:hover .hover-anchor {
   --swal2-cancel-button-background-color: #fff;
   --swal2-cancel-button-color: #190005;
   --swal2-cancel-button-box-shadow: 0 0 0 1px #d7d9e1 inset;
+
+  /* TOASTS */
+  --swal2-toast-tint: 0%;
+  --swal2-toast-border: none;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -8154,6 +8163,7 @@ tr:hover .hover-anchor {
   --swal2-cancel-button-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
 
   /* TOASTS */
+  --swal2-toast-tint: 0%;
   --swal2-toast-border: 1px solid rgba(0, 0, 0, 0.175);
   --swal2-toast-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
 }
@@ -8327,6 +8337,7 @@ tr:hover .hover-anchor {
   --swal2-cancel-button-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
 
   /* TOASTS */
+  --swal2-toast-tint: 0%;
   --swal2-toast-border: 1px solid rgba(0, 0, 0, 0.1);
   --swal2-toast-box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
 }
@@ -8498,6 +8509,7 @@ tr:hover .hover-anchor {
   --swal2-cancel-button-box-shadow: none;
 
   /* TOASTS */
+  --swal2-toast-tint: 0%;
   --swal2-toast-border: none;
   --swal2-toast-box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
