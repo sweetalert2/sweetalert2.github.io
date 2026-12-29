@@ -1,3 +1,5 @@
 [install]
 # Only install package versions published at least 7 days ago
 minimumReleaseAge = 604800
+# Our own package, every release is approved by the maintainer
+minimumReleaseAgeExcludes = ["sweetalert2"]
