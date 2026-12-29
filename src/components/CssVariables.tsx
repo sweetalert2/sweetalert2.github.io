@@ -25,11 +25,16 @@ const cssVariables = [
   ['input-border', '1px solid #d9d9d9', 'Border of the input when it is not focused.'],
   ['input-border-radius', '0.1875em', 'Rounded corners of the input.'],
   ['input-background', 'transparent', 'Background of the input.'],
-  ['toast-border', 'none', 'Border of toasts.'],
+  ['toast-border', '1px solid, a softer color of the icon', 'Border of toasts.'],
   ['toast-box-shadow', 'a soft shadow', 'Shadow of toasts.'],
+  ['toast-tint', '14%', 'How much of the icon color is in the background of toasts. Use 0% to turn it off.'],
   ['show-animation', 'swal2-show 0.3s', 'Animation when the popup opens.'],
   ['hide-animation', 'swal2-hide 0.15s forwards', 'Animation when the popup closes.'],
-  ['timer-progress-bar-background', 'rgba(0, 0, 0, 0.3)', 'Background of the timer progress bar.'],
+  [
+    'timer-progress-bar-background',
+    'rgba(0, 0, 0, 0.3), in toasts the color of the icon',
+    'Background of the timer progress bar.',
+  ],
 ]
 
 export function CssVariables() {

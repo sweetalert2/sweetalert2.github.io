@@ -35,7 +35,7 @@ function Recipe() {
           <a href="./draw-attention.html">Draw Attention / Persistent Dialog</a>
         </li>
         <li>
-          <a href="./colored-toasts.html">Colored Toasts</a>
+          <a href="./colored-toasts.html">Solid Color Toasts</a>
         </li>
         <li>
           <a href="./crop-image.html">Crop User Image with Cropper.js</a>

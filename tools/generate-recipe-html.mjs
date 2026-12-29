@@ -75,9 +75,9 @@ const recipes = [
   },
   {
     name: 'colored-toasts',
-    title: 'Colored Toasts',
+    title: 'Solid Color Toasts',
     description:
-      'Create colored SweetAlert2 toast notifications with Swal.mixin(), iconColor and a timer progress bar.',
+      'Create SweetAlert2 toast notifications with a solid background color using Swal.mixin(), iconColor and customClass.',
   },
   {
     name: 'crop-image',
