@@ -9,7 +9,13 @@ function Recipe() {
   return (
     <>
       <Nav recipeGallery />
-      <h1>Colored Toasts</h1>
+      <h1>Solid Color Toasts</h1>
+
+      <p>
+        Since v11.27.0, toasts are lightly tinted with the color of their icon by default. For a stronger tint, increase{' '}
+        <strong>--swal2-toast-tint</strong> (<strong>14%</strong> by default). Use this recipe for a solid background
+        with a white icon and white text.
+      </p>
 
       <Sandpack
         files={{
