@@ -1,4 +1,4 @@
-import { _ as renderRecipe, a as Icons, c as DeclarativeTemplates, d as Installation, f as Examples, g as Nav, h as Header, i as InputTypes, l as CssVariables, n as Sponsors, o as HandlingDismissals, p as Showcase, r as Methods, s as HandlingButtons, t as Themes, u as ConfigurationParams, v as require_jsx_runtime } from "./components-DNtOVHeA.js";
+import { _ as renderRecipe, a as Icons, c as DeclarativeTemplates, d as Installation, f as Examples, g as Nav, h as Header, i as InputTypes, l as CssVariables, n as Sponsors, o as HandlingDismissals, p as Showcase, r as Methods, s as HandlingButtons, t as Themes, u as ConfigurationParams, v as require_jsx_runtime } from "./components-CgFDMBxt.js";
 // src/index.tsx
 var import_jsx_runtime = require_jsx_runtime();
 renderRecipe(/* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [

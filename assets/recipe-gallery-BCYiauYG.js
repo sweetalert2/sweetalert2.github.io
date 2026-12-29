@@ -1,4 +1,4 @@
-import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-DNtOVHeA.js";
+import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-CgFDMBxt.js";
 // recipe-gallery/index.tsx
 var import_jsx_runtime = require_jsx_runtime();
 function Recipe() {
@@ -49,7 +49,7 @@ function Recipe() {
 				}) }),
 				/* @__PURE__ */ import_jsx_runtime.jsx("li", { children: /* @__PURE__ */ import_jsx_runtime.jsx("a", {
 					href: "./colored-toasts.html",
-					children: "Colored Toasts"
+					children: "Solid Color Toasts"
 				}) }),
 				/* @__PURE__ */ import_jsx_runtime.jsx("li", { children: /* @__PURE__ */ import_jsx_runtime.jsx("a", {
 					href: "./crop-image.html",

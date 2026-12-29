@@ -1,4 +1,4 @@
-import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-DNtOVHeA.js";
+import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-CgFDMBxt.js";
 // src/404.tsx
 var import_jsx_runtime = require_jsx_runtime();
 function NotFound() {

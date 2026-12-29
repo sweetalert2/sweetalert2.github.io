@@ -38866,13 +38866,18 @@ var cssVariables = [
 	],
 	[
 		"toast-border",
-		"none",
+		"1px solid, a softer color of the icon",
 		"Border of toasts."
 	],
 	[
 		"toast-box-shadow",
 		"a soft shadow",
 		"Shadow of toasts."
+	],
+	[
+		"toast-tint",
+		"14%",
+		"How much of the icon color is in the background of toasts. Use 0% to turn it off."
 	],
 	[
 		"show-animation",
@@ -38886,7 +38891,7 @@ var cssVariables = [
 	],
 	[
 		"timer-progress-bar-background",
-		"rgba(0, 0, 0, 0.3)",
+		"rgba(0, 0, 0, 0.3), in toasts the color of the icon",
 		"Background of the timer progress bar."
 	]
 ];
