@@ -5,5 +5,5 @@
   "quoteProps": "consistent",
   "trailingComma": "es5",
   "sortPackageJson": false,
-  "ignorePatterns": ["dist", ".oxfmtrc.json"],
+  "ignorePatterns": ["dist", "index.html", "404.html", ".oxfmtrc.json"],
 }
