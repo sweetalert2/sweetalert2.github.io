@@ -1,5 +1,5 @@
-import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-DRt1o4Sr.js";
-import { n as __vitePreload, t as Sandpack } from "./Sandpack-CZ92B-9z.js";
+import { _ as renderRecipe, g as Nav, v as require_jsx_runtime } from "./components-BD7-KIY3.js";
+import { n as __vitePreload, t as Sandpack } from "./Sandpack-Dk0497_0.js";
 // recipe-gallery/draw-attention.tsx
 var import_jsx_runtime = require_jsx_runtime();
 var src = (await __vitePreload(async () => {

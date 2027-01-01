@@ -37424,7 +37424,7 @@ function ConfigurationParams() {
 								}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("h4", { children: "width" }),
 								/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
-								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "'32em'" })
+								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "'28em'" })
 							] }), /* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
 								"Popup window width, including paddings (",
 								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "box-sizing: border-box" }),
@@ -37447,7 +37447,7 @@ function ConfigurationParams() {
 								}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("h4", { children: "padding" }),
 								/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
-								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "'0 0 1.25em'" })
+								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "'1em 0 1.5em'" })
 							] }), /* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
 								"Popup window padding. Can be in any CSS unit (",
 								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "px" }),
@@ -37475,7 +37475,7 @@ function ConfigurationParams() {
 								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "color" }),
 								" property). The default color is",
 								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "'#545454'" }),
+								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "'#3a3d45'" }),
 								"."
 							] })]
 						}),
@@ -37870,7 +37870,7 @@ function ConfigurationParams() {
 							] }), /* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
 								"Use this to change the background color of the \"Confirm\"-button. The default color is",
 								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "#3085d6" })
+								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "#7066e0" })
 							] })]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("tr", {
@@ -37884,11 +37884,7 @@ function ConfigurationParams() {
 								/* @__PURE__ */ import_jsx_runtime.jsx("h4", { children: "denyButtonColor" }),
 								/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "undefined" })
-							] }), /* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
-								"Use this to change the background color of the \"Deny\"-button. The default color is",
-								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "#dd6b55" })
-							] })]
+							] }), /* @__PURE__ */ import_jsx_runtime.jsx("td", { children: "Use this to change the background color of the \"Deny\"-button. The default is a light red. With a custom color the button text is white." })]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("tr", {
 							id: "cancelButtonColor",
@@ -37901,11 +37897,7 @@ function ConfigurationParams() {
 								/* @__PURE__ */ import_jsx_runtime.jsx("h4", { children: "cancelButtonColor" }),
 								/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("i", { children: "undefined" })
-							] }), /* @__PURE__ */ import_jsx_runtime.jsxs("td", { children: [
-								"Use this to change the background color of the \"Cancel\"-button. The default color is",
-								" ",
-								/* @__PURE__ */ import_jsx_runtime.jsx("strong", { children: "#aaa" })
-							] })]
+							] }), /* @__PURE__ */ import_jsx_runtime.jsx("td", { children: "Use this to change the background color of the \"Cancel\"-button. The default is a light gray. With a custom color the button text is white." })]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("tr", {
 							id: "confirmButtonAriaLabel",
@@ -38806,12 +38798,12 @@ console.log(swalInstance.params.icon)  // info` })]
 var cssVariables = [
 	[
 		"width",
-		"32em",
+		"28em",
 		"Width of the popup."
 	],
 	[
 		"padding",
-		"0 0 1.25em",
+		"1em 0 1.5em",
 		"Padding of the popup."
 	],
 	[
@@ -38821,7 +38813,7 @@ var cssVariables = [
 	],
 	[
 		"color",
-		"#545454",
+		"#3a3d45",
 		"Text color of the popup."
 	],
 	[
@@ -38831,8 +38823,13 @@ var cssVariables = [
 	],
 	[
 		"border-radius",
-		"0.3125rem",
+		"0.875rem, in toasts 0.3125rem",
 		"Rounded corners of the popup."
+	],
+	[
+		"box-shadow",
+		"a large soft shadow",
+		"Shadow of modals. Toasts use --swal2-toast-box-shadow."
 	],
 	[
 		"backdrop",
@@ -38845,9 +38842,24 @@ var cssVariables = [
 		"Focus outline of the buttons, as a box-shadow. An rgba() color is replaced with the color of the button."
 	],
 	[
+		"icon-tint",
+		"14%",
+		"How much of the icon color is in the background of icons in modals. Use 0% to remove the background."
+	],
+	[
+		"icon-ring",
+		"0",
+		"Width of the outline of icons in modals, for example 0.25em."
+	],
+	[
+		"close-button-gap",
+		"0.5333em, in toasts 0px",
+		"Space between the close button and the side of the popup. Needs a unit, even for 0px."
+	],
+	[
 		"confirm-button-background-color",
 		"#7066e0",
-		"Background color of the \"Confirm\" button."
+		"Background color of the \"Confirm\" button. Links, the loader and progress steps follow it."
 	],
 	[
 		"confirm-button-color",
@@ -38856,47 +38868,52 @@ var cssVariables = [
 	],
 	[
 		"confirm-button-border-radius",
-		"0.25em",
+		"0.5rem",
 		"Rounded corners of the \"Confirm\" button."
 	],
 	[
+		"action-button-tint",
+		"14%",
+		"How much of their color is in the default background of the \"Deny\" and \"Cancel\" buttons."
+	],
+	[
 		"deny-button-background-color",
-		"#dc3741",
+		"a light red",
 		"Background color of the \"Deny\" button."
 	],
 	[
 		"deny-button-color",
-		"#fff",
+		"a dark red, white on a custom background",
 		"Text color of the \"Deny\" button."
 	],
 	[
 		"deny-button-border-radius",
-		"0.25em",
+		"0.5rem",
 		"Rounded corners of the \"Deny\" button."
 	],
 	[
 		"cancel-button-background-color",
-		"#6e7881",
+		"a light gray",
 		"Background color of the \"Cancel\" button."
 	],
 	[
 		"cancel-button-color",
-		"#fff",
+		"a dark gray, white on a custom background",
 		"Text color of the \"Cancel\" button."
 	],
 	[
 		"cancel-button-border-radius",
-		"0.25em",
+		"0.5rem",
 		"Rounded corners of the \"Cancel\" button."
 	],
 	[
 		"input-border",
-		"1px solid #d9d9d9",
+		"1px solid #8a8d93",
 		"Border of the input when it is not focused."
 	],
 	[
 		"input-border-radius",
-		"0.1875em",
+		"0.5rem",
 		"Rounded corners of the input."
 	],
 	[
@@ -38921,12 +38938,12 @@ var cssVariables = [
 	],
 	[
 		"show-animation",
-		"swal2-show 0.3s",
+		"swal2-show 0.28s cubic-bezier(0.16, 1, 0.3, 1)",
 		"Animation when the popup opens."
 	],
 	[
 		"hide-animation",
-		"swal2-hide 0.15s forwards",
+		"swal2-hide 0.14s ease-in forwards",
 		"Animation when the popup closes."
 	],
 	[

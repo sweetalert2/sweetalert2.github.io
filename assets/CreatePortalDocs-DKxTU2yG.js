@@ -1,4 +1,4 @@
-import { v as require_jsx_runtime } from "./components-DRt1o4Sr.js";
+import { v as require_jsx_runtime } from "./components-BD7-KIY3.js";
 // recipe-gallery/components/CreatePortalDocs.tsx
 var import_jsx_runtime = require_jsx_runtime();
 function CreatePortalDocs() {
