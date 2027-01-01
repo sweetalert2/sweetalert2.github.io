@@ -32,7 +32,7 @@
     "react-day-picker": "^10.0.0",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.13.0",
-    "sweetalert2": "^11.27.0",
+    "sweetalert2": "^11.28.0",
     "sweetalert2-react-content": "^5.1.1"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.0",
     "animate.css": "^4.1.1",
-    "oxfmt": "^0.72.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.51.0",
     "sass": "^2.0.0",
     "typescript": "^7.0.0",
