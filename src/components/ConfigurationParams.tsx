@@ -239,7 +239,7 @@ export function ConfigurationParams() {
                 <a className="hover-anchor" href="#width" children="#" />
                 <h4>width</h4>
                 <br />
-                <i>'32em'</i>
+                <i>'28em'</i>
               </td>
               <td>
                 Popup window width, including paddings (<i>box-sizing: border-box</i>). Can be in any CSS unit (
@@ -251,7 +251,7 @@ export function ConfigurationParams() {
                 <a className="hover-anchor" href="#padding" children="#" />
                 <h4>padding</h4>
                 <br />
-                <i>'0 0 1.25em'</i>
+                <i>'1em 0 1.5em'</i>
               </td>
               <td>
                 Popup window padding. Can be in any CSS unit (<strong>px</strong>, <strong>em/rem</strong>,{' '}
@@ -267,7 +267,7 @@ export function ConfigurationParams() {
               </td>
               <td>
                 Color for title, content and footer (CSS <strong>color</strong> property). The default color is{' '}
-                <strong>'#545454'</strong>.
+                <strong>'#3a3d45'</strong>.
               </td>
             </tr>
             <tr id="background">
@@ -506,7 +506,7 @@ export function ConfigurationParams() {
               </td>
               <td>
                 Use this to change the background color of the "Confirm"-button. The default color is{' '}
-                <strong>#3085d6</strong>
+                <strong>#7066e0</strong>
               </td>
             </tr>
             <tr id="denyButtonColor">
@@ -517,8 +517,8 @@ export function ConfigurationParams() {
                 <i>undefined</i>
               </td>
               <td>
-                Use this to change the background color of the "Deny"-button. The default color is{' '}
-                <strong>#dd6b55</strong>
+                Use this to change the background color of the "Deny"-button. The default is a light red. With a custom
+                color the button text is white.
               </td>
             </tr>
             <tr id="cancelButtonColor">
@@ -529,8 +529,8 @@ export function ConfigurationParams() {
                 <i>undefined</i>
               </td>
               <td>
-                Use this to change the background color of the "Cancel"-button. The default color is{' '}
-                <strong>#aaa</strong>
+                Use this to change the background color of the "Cancel"-button. The default is a light gray. With a
+                custom color the button text is white.
               </td>
             </tr>
             <tr id="confirmButtonAriaLabel">
